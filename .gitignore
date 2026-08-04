@@ -1,0 +1,107 @@
+#Python
+**pycache**/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+#Virtual Environment
+venv/
+myenv/
+.env/
+.venv/
+
+# Environment Variables
+.env_remote
+.env
+.env.*
+.env.example
+
+
+#IDE
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#OS Files
+
+.DS_Store
+Thumbs.db
+
+# Testing
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+
+# Logs
+
+*.log
+logs/
+
+# Database
+
+*.db
+*.sqlite
+*.sqlite3
+campusx.db
+
+# Uploads
+
+uploads/*
+!uploads/.gitkeep
+
+# Build
+
+build/
+dist/
+*.egg-info/
+
+# Alembic
+
+alembic/versions/**pycache**/
+
+# FastAPI Cache
+
+.fastapi_cache/
+
+# AWS
+
+.aws/
+
+# Secrets
+
+secrets.json
+credentials.json
+
+# Node (if used for tooling)
+
+node_modules/
+
+# Mypy
+
+.mypy_cache/
+
+# Ruff
+
+.ruff_cache/
+
+# Pyright
+
+.pyright/
+
+# Coverage
+
+.coverage.*
+coverage.xml
+
+# Temporary files
+
+*.tmp
+*.temp
+
+
+
